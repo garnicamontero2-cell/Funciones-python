@@ -5,4 +5,7 @@ def valor_absoluto(n):
 # Pruebas rápidas
 print(valor_absoluto(-15))  # 15
 print(valor_absoluto(-8))    # 8
-print(valor_absoluto(-3))    # 0
+print(valor_absoluto(-3))    # 
+print(valor_absoluto(-3))  # 15
+print(valor_absoluto(-89))    # 8
+print(valor_absoluto(-23))    # 0
