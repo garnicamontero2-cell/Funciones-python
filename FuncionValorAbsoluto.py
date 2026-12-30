@@ -3,6 +3,6 @@ def valor_absoluto(n):
 
 
 # Pruebas rápidas
-print(valor_absoluto(-15))  # 15
-print(valor_absoluto(-8))    # 8
-print(valor_absoluto(-3))    # 0
+print(valor_absoluto(-1))  # 15
+print(valor_absoluto(-1))    # 8
+print(valor_absoluto(-1))    # 0
