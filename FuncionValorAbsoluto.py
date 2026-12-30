@@ -6,3 +6,6 @@ def valor_absoluto(n):
 print(valor_absoluto(-1))  # 15
 print(valor_absoluto(-1))    # 8
 print(valor_absoluto(-1))    # 0
+print(valor_absoluto(-2))  # 15
+print(valor_absoluto(-2))    # 8
+print(valor_absoluto(-2))    # 0
